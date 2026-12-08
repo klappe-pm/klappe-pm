@@ -3,7 +3,7 @@
 I'm a product manager who ships: developer platforms, experimentation and AI agents.
 I build tools for people who build with AI, and I run [**lappe.ai**](https://lappe.ai), an AI consulting practice in Orange County, CA.
 
-#### Open source: try it today
+#### Open Source
 
 | Project | What it does | |
 |---|---|---|
@@ -17,16 +17,16 @@ curl -fsSL https://macbolt.dev/install.sh | bash   # MacBolt (macOS 26)
 pipx install stratarc                               # stratarc (Python 3.11+)
 ```
 
-#### In early access
+#### Early Access
 
 | Product | For | Status |
 |---|---|---|
 | [**Verdict**](https://verdictab.dev) | Describe an experiment and your agent runs it, warehouse-native with guardrails and rollback. You make the call. | [Waitlist](https://verdictab.dev/waitlist/) |
 | [**Jobbing**](https://jobbing.dev) | Your career, as code. A win log, job-board watching and resumes where every number is checked against your notes. | [Waitlist](https://jobbing.dev/waitlist/) |
-| [**Holy Sheet!**](https://holysheet.ai) | Sometimes you just need a formula. Describe the task and get one tested formula for Google Sheets, with a plain explanation. | [Waitlist](https://holysheet.ai/waitlist) |
-| **DIBS** <!-- TODO: link the public URL once DIBS is deployed --> | For real-estate agents: the offer packet is ready on your phone, with escrow deadlines tracked. It prepares and you approve. California first. | In development |
+| [**Holy Sheet!**](https://holysheet.ai) | Sometimes you just need a formula. Describe the task and get one tested formula for Google Sheets, with a plain explanation. | [Waitlist](https://holysheet.ai/waitlist) | [https://dibs-rosy.vercel.app/](https://dibs-rosy.vercel.app/waitlist)
+| **DIBS** <!-- TODO: link the public URL once DIBS is deployed --> | For real-estate agents: the offer packet is ready on your phone, with escrow deadlines tracked. It prepares and you approve. California first. | Waitlist]([https://holysheet.ai/waitlist](https://dibs-rosy.vercel.app/](https://dibs-rosy.vercel.app/waitlist) |
 
-#### Work with me
+#### Let's boogie!
 
 [lappe.ai](https://lappe.ai) helps teams that already use AI get more out of it: connecting people and systems, seeing what the AI is doing and controlling what it costs.
 → [**Start a conversation**](https://lappe.ai/contact/)
