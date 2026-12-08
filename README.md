@@ -1,9 +1,7 @@
 ### Kevin Lappe
 
 I'm a product manager who ships: developer platforms, experimentation and AI agents.
-I build tools for people who build with AI, and I run [**lappe.ai**](https://lappe.ai), an AI consulting practice in Orange County.
-
-Observe people. Ask questions. Form opinions. Take positions. Experiment. Annoy the status quo.
+I build tools for people who build with AI, and I run [**lappe.ai**](https://lappe.ai), an AI consulting practice in Orange County, CA.
 
 #### Open source: try it today
 
