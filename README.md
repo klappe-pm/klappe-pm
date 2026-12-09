@@ -12,10 +12,6 @@ I build tools for people who build with AI, and I run [**lappe.ai**](https://lap
 | [**Lynter**](https://lynter.dev) | One `lynter.yaml` lints and fixes Obsidian notes and code. It uses the same Rust engine in the editor, the CLI, CI and agent hooks. | [![release](https://img.shields.io/github/v/release/klappe-pm/lynter?style=flat-square&label=)](https://github.com/klappe-pm/lynter/releases) |
 | [**stratarc**](https://pypi.org/project/stratarc/) | One agent configuration source, rendered into Claude Code, Codex, Gemini CLI, Cursor and OpenCode. Run `diff` and `check` before `sync`. | [![PyPI](https://img.shields.io/pypi/v/stratarc?style=flat-square&label=)](https://pypi.org/project/stratarc/) |
 
-```sh
-curl -fsSL https://macbolt.dev/install.sh | bash   # MacBolt (macOS 26)
-pipx install stratarc                               # stratarc (Python 3.11+)
-```
 
 #### Early Access
 
